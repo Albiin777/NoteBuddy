@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoteBuddy | KTU Semester Preparation Companion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page">
+        <!-- decorative blobs -->
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+
+        <div class="content">
+            <div class="wrap">
+                <!-- ─── Header ─── -->
+                <header>
+                    <div class="nav-left">
+                        <div class="brand">
+                            <div class="logo-icon">
+                                <!-- Open book icon matching image -->
+                                <svg viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M4 8.5C4 8.5 9 6.5 17 6.5C25 6.5 30 8.5 30 8.5V26.5C30 26.5 25 24.5 17 24.5C9 24.5 4 26.5 4 26.5V8.5Z"
+                                        stroke="#1e2d4a" stroke-width="2.2" stroke-linejoin="round" fill="#ffffff" />
+                                    <line x1="17" y1="6.5" x2="17" y2="24.5" stroke="#1e2d4a" stroke-width="2.2" />
+                                    <path d="M8 11.5C10.5 11 13.5 10.5 16 10.5" stroke="#4a7fb5" stroke-width="1.6"
+                                        stroke-linecap="round" />
+                                    <path d="M8 15C10.5 14.5 13.5 14 16 14" stroke="#4a7fb5" stroke-width="1.6"
+                                        stroke-linecap="round" />
+                                    <path d="M8 18.5C10.5 18 13.5 17.5 16 17.5" stroke="#4a7fb5" stroke-width="1.6"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            NoteBuddy
+                        </div>
+                    </div>
+                    <div class="ktu-badge">
+                        <!-- Graduation cap -->
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 3L2 8l10 5 10-5-10-5z" fill="#1e2d4a" />
+                            <path d="M6 10.5V16c0 1.657 2.686 3 6 3s6-1.343 6-3v-5.5" stroke="#1e2d4a"
+                                stroke-width="1.8" stroke-linecap="round" />
+                            <line x1="20" y1="8" x2="20" y2="14" stroke="#1e2d4a" stroke-width="1.8"
+                                stroke-linecap="round" />
+                            <circle cx="20" cy="15" r="1.2" fill="#1e2d4a" />
+                        </svg>
+                        Made for KTU
+                    </div>
+                </header>
+
+                <!-- ─── Hero ─── -->
+                <section class="hero">
+                    <div class="hero-text">
+                        <h1>Your semester,<br>made <span class="highlight">simpler.</span></h1>
+                        <p class="hero-subtitle">Turn question papers and study materials into structured, exam-ready
+                            preparation with the help of AI.</p>
+
+                        <div class="scheme-row">
+                            <button class="scheme-btn" id="card2019" onclick="selectScheme('2019')">
+                                <div class="scheme-btn-icon">
+                                    <!-- Graduation cap -->
+                                    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M18 7L4 14l14 7 14-7-14-7z" fill="#2d4263" stroke="#1e2d4a"
+                                            stroke-width="1.8" stroke-linejoin="round" />
+                                        <path d="M9 16.5v6.5c0 2.5 4 4.5 9 4.5s9-2 9-4.5v-6.5" stroke="#1e2d4a"
+                                            stroke-width="2" stroke-linecap="round" fill="none" />
+                                        <line x1="29" y1="14" x2="29" y2="22" stroke="#d4a843" stroke-width="2"
+                                            stroke-linecap="round" />
+                                        <circle cx="29" cy="23" r="1.6" fill="#d4a843" />
+                                    </svg>
+                                </div>
+                                <div class="scheme-btn-text">
+                                    <h3>2019 Scheme</h3>
+                                    <p>Prepare with your scheme</p>
+                                </div>
+                                <div class="scheme-btn-arrow">→</div>
+                            </button>
+                            <button class="scheme-btn" id="card2024" onclick="selectScheme('2024')">
+                                <div class="scheme-btn-icon">
+                                    <!-- Notepad / checklist -->
+                                    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <rect x="7" y="6" width="22" height="25" rx="3.5" fill="#ffffff"
+                                            stroke="#1e2d4a" stroke-width="2" />
+                                        <!-- rings at top -->
+                                        <path d="M11 6V3.5M16 6V3.5M21 6V3.5M26 6V3.5" stroke="#1e2d4a" stroke-width="2"
+                                            stroke-linecap="round" />
+                                        <!-- checklist lines -->
+                                        <polyline points="11,14 13.5,16.5 18,12" stroke="#4a7fb5" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                        <line x1="20.5" y1="14.5" x2="25.5" y2="14.5" stroke="#c0c9d6"
+                                            stroke-width="1.8" stroke-linecap="round" />
+                                        <polyline points="11,21 13.5,23.5 18,19" stroke="#4a7fb5" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                        <line x1="20.5" y1="21.5" x2="25.5" y2="21.5" stroke="#c0c9d6"
+                                            stroke-width="1.8" stroke-linecap="round" />
+                                    </svg>
+                                </div>
+                                <div class="scheme-btn-text">
+                                    <h3>2024 Scheme</h3>
+                                    <p>Prepare with your scheme</p>
+                                </div>
+                                <div class="scheme-btn-arrow">→</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right Illustration matching the image -->
+                    <div class="hero-illustration">
+                        <div class="illustration-container">
+                            <svg class="illustration-svg" viewBox="0 0 460 320" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <!-- Background soft blue shadow puddle -->
+                                <ellipse cx="260" cy="225" rx="175" ry="50" fill="#d8e7f5" opacity="0.6" />
+
+                                <!-- Decorative sparks / rays -->
+                                <path d="M125 55L110 40M135 68L150 63M140 85L155 92" stroke="#f2b450" stroke-width="3"
+                                    stroke-linecap="round" />
+                                <path d="M345 52L340 38M355 60L360 48M338 65L325 55" stroke="#1e2d4a" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <path d="M295 75L298 67L306 65L298 63L295 55L292 63L284 65L292 67Z" fill="#1e2d4a" />
+                                <path d="M430 145L432 139L438 137L432 135L430 129L428 135L422 137L428 139Z"
+                                    fill="#1e2d4a" />
+                                <path d="M415 62L418 52L428 50L418 48L415 38L412 48L402 50L412 52Z" fill="#f2b450" />
+
+                                <!-- Stacked Books -->
+                                <!-- Bottom book: pages (white/cream) -->
+                                <path d="M78 185 L182 170 L212 186 L108 202 Z" fill="#faf5ea" stroke="#1e2d4a"
+                                    stroke-width="2" />
+                                <path d="M78 185 L108 202 L108 226 L78 208 Z" fill="#ffffff" stroke="#1e2d4a"
+                                    stroke-width="2" />
+                                <path d="M108 202 L212 186 L212 210 L108 226 Z" fill="#f3eee0" stroke="#1e2d4a"
+                                    stroke-width="2" />
+                                <!-- Bottom book cover base -->
+                                <path d="M75 208 L108 227 L216 211 L183 192" stroke="#1e2d4a" stroke-width="2.5"
+                                    fill="none" />
+
+                                <!-- Top blue book -->
+                                <path d="M84 145 L188 130 L220 148 L116 163 Z" fill="#366aa6" stroke="#1e2d4a"
+                                    stroke-width="2.5" />
+                                <path d="M84 145 L116 163 L116 182 L84 163 Z" fill="#2d5b91" stroke="#1e2d4a"
+                                    stroke-width="2.5" />
+                                <path d="M116 163 L220 148 L220 167 L116 182 Z" fill="#f8f4e8" stroke="#1e2d4a"
+                                    stroke-width="2.2" />
+                                <!-- Top book decorative spine stripe -->
+                                <path d="M92 144 L92 165" stroke="#1e2d4a" stroke-width="1.8" />
+                                <path d="M116 164 L165 156" stroke="#1e2d4a" stroke-width="1.5" />
+
+                                <!-- Yellow bookmark ribbon hanging down from top book -->
+                                <path d="M162 158 L162 195 L170 190 L178 195 L178 156 Z" fill="#f2b450" stroke="#1e2d4a"
+                                    stroke-width="2" stroke-linejoin="round" />
+
+                                <!-- Spiral Checklist Notepad -->
+                                <g transform="rotate(3 330 160)">
+                                    <!-- Pad base shadow -->
+                                    <rect x="250" y="80" width="138" height="175" rx="14" fill="#ebe4d6"
+                                        stroke="#1e2d4a" stroke-width="2.5" />
+                                    <!-- Pad white paper surface -->
+                                    <rect x="245" y="75" width="138" height="175" rx="14" fill="#ffffff"
+                                        stroke="#1e2d4a" stroke-width="2.5" />
+
+                                    <!-- Top spiral rings -->
+                                    <path d="M265 72 C265 64 273 64 273 72 C273 78 265 78 265 72" stroke="#1e2d4a"
+                                        stroke-width="2.4" fill="none" />
+                                    <path d="M285 72 C285 64 293 64 293 72 C293 78 285 78 285 72" stroke="#1e2d4a"
+                                        stroke-width="2.4" fill="none" />
+                                    <path d="M305 72 C305 64 313 64 313 72 C313 78 305 78 305 72" stroke="#1e2d4a"
+                                        stroke-width="2.4" fill="none" />
+                                    <path d="M325 72 C325 64 333 64 333 72 C333 78 325 78 325 72" stroke="#1e2d4a"
+                                        stroke-width="2.4" fill="none" />
+                                    <path d="M345 72 C345 64 353 64 353 72 C345 78 345 78 345 72" stroke="#1e2d4a"
+                                        stroke-width="2.4" fill="none" />
+                                    <path d="M365 72 C365 64 373 64 373 72 C373 78 365 78 365 72" stroke="#1e2d4a"
+                                        stroke-width="2.4" fill="none" />
+
+                                    <!-- Checkbox 1: Study -->
+                                    <rect x="268" y="105" width="18" height="18" rx="4" stroke="#1e2d4a"
+                                        stroke-width="2.2" fill="#ffffff" />
+                                    <polyline points="270,114 275,119 285,108" stroke="#1e2d4a" stroke-width="2.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                    <text x="296" y="120" font-family="'Playfair Display', serif" font-style="italic"
+                                        font-weight="700" font-size="20" fill="#1e2d4a">Study</text>
+
+                                    <!-- Checkbox 2: Prepare -->
+                                    <rect x="268" y="145" width="18" height="18" rx="4" stroke="#1e2d4a"
+                                        stroke-width="2.2" fill="#ffffff" />
+                                    <polyline points="270,154 275,159 285,148" stroke="#1e2d4a" stroke-width="2.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                    <text x="296" y="160" font-family="'Playfair Display', serif" font-style="italic"
+                                        font-weight="700" font-size="20" fill="#1e2d4a">Prepare</text>
+
+                                    <!-- Checkbox 3: Score! -->
+                                    <rect x="268" y="185" width="18" height="18" rx="4" stroke="#1e2d4a"
+                                        stroke-width="2.2" fill="#ffffff" />
+                                    <polyline points="270,194 275,199 285,188" stroke="#1e2d4a" stroke-width="2.5"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                    <text x="296" y="200" font-family="'Playfair Display', serif" font-style="italic"
+                                        font-weight="700" font-size="20" fill="#1e2d4a">Score!</text>
+                                    <line x1="294" y1="210" x2="352" y2="207" stroke="#1e2d4a" stroke-width="1.8"
+                                        stroke-linecap="round" />
+                                </g>
+
+                                <!-- Mug with heart and Pen -->
+                                <g transform="translate(390, 80)">
+                                    <!-- Pen leaning -->
+                                    <rect x="18" y="5" width="14" height="95" rx="4" transform="rotate(18 18 5)"
+                                        fill="#234673" stroke="#1e2d4a" stroke-width="2.2" />
+                                    <polygon points="40,94 48,97 45,108" fill="#d9dbdf" stroke="#1e2d4a"
+                                        stroke-width="1.5" />
+                                    <path d="M12 28 L25 32" stroke="#d4a843" stroke-width="2" />
+                                    <path d="M8 15 L22 19" stroke="#1e2d4a" stroke-width="2" />
+
+                                    <!-- Mug holder -->
+                                    <rect x="10" y="85" width="46" height="58" rx="8" fill="#ffffff" stroke="#1e2d4a"
+                                        stroke-width="2.4" />
+                                    <!-- Heart on mug -->
+                                    <path
+                                        d="M33 110 C33 104 26 102 24 107 C22 102 15 104 15 110 C15 116 24 122 24 122 C24 122 33 116 33 110 Z"
+                                        fill="#909aa8" />
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ─── Editor (Hidden until scheme clicked) ─── -->
+                <section class="editor" id="editor">
+                    <div class="editor-head">
+                        <h2 id="editorTitle">Personalise your prompt</h2>
+                        <span class="editor-badge" id="schemeBadge">2024 SCHEME</span>
+                    </div>
+                    <div class="fields">
+                        <div class="field">
+                            <label for="subject">COURSE / SUBJECT NAME</label>
+                            <input id="subject" placeholder="e.g. Computer Networks">
+                        </div>
+                        <div class="field">
+                            <label for="code">SUBJECT CODE</label>
+                            <input id="code" placeholder="e.g. PCCST501">
+                        </div>
+                        <div class="field">
+                            <label for="semester">SEMESTER</label>
+                            <input id="semester" placeholder="e.g. S5">
+                        </div>
+                        <div class="field">
+                            <label for="branch">BRANCH</label>
+                            <input id="branch" value="B.Tech Computer Science and Engineering">
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <button class="primary" onclick="copyPrompt()">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                                <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                            </svg>
+                            Copy complete prompt
+                        </button>
+                        <button class="secondary" onclick="togglePreview()">Preview / edit prompt</button>
+                    </div>
+                    <textarea id="promptPreview" spellcheck="false"></textarea>
+                </section>
+
+                <!-- ─── Guide Section ─── -->
+                <section class="guide-section" id="guide-section">
+                    <div class="guide-intro">
+                        <div class="guide-bulb">
+                            <!-- Lightbulb icon -->
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="20" r="10" stroke="#1e2d4a" stroke-width="2.4" fill="#faf5ea" />
+                                <path d="M20 30 Q20 34 24 34 Q28 34 28 30" stroke="#1e2d4a" stroke-width="2.4"
+                                    fill="none" />
+                                <line x1="21" y1="34" x2="27" y2="34" stroke="#1e2d4a" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <line x1="22" y1="37" x2="26" y2="37" stroke="#1e2d4a" stroke-width="2"
+                                    stroke-linecap="round" />
+                                <path d="M21 20 Q22 17 24 18 Q26 19 27 16" stroke="#f2b450" stroke-width="1.8"
+                                    fill="none" stroke-linecap="round" />
+                                <!-- shine rays -->
+                                <line x1="24" y1="7" x2="24" y2="4" stroke="#f2b450" stroke-width="2.2"
+                                    stroke-linecap="round" />
+                                <line x1="33" y1="11" x2="35.5" y2="8.5" stroke="#f2b450" stroke-width="2.2"
+                                    stroke-linecap="round" />
+                                <line x1="15" y1="11" x2="12.5" y2="8.5" stroke="#f2b450" stroke-width="2.2"
+                                    stroke-linecap="round" />
+                                <line x1="37" y1="20" x2="40" y2="20" stroke="#f2b450" stroke-width="2.2"
+                                    stroke-linecap="round" />
+                                <line x1="11" y1="20" x2="8" y2="20" stroke="#f2b450" stroke-width="2.2"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h2>A quick guide to get started</h2>
+                            <p>Choose your scheme, enter your subject code and name, copy the prompt and use it with any
+                                AI model.</p>
+                        </div>
+                    </div>
+
+                    <div class="guide-steps">
+                        <!-- Step 1 -->
+                        <div class="guide-step">
+                            <div class="step-number">1</div>
+                            <div class="step-icon">
+                                <!-- Balance scales icon -->
+                                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <line x1="16" y1="4" x2="16" y2="27" stroke="#1e2d4a" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <line x1="8" y1="27" x2="24" y2="27" stroke="#1e2d4a" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <line x1="6" y1="9" x2="26" y2="9" stroke="#1e2d4a" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <path d="M4 9 L8 17 Q6 19 4 17 Z" stroke="#1e2d4a" stroke-width="1.8" fill="none"
+                                        stroke-linejoin="round" />
+                                    <path d="M24 9 L28 17 Q26 19 24 17 Z" stroke="#1e2d4a" stroke-width="1.8"
+                                        fill="none" stroke-linejoin="round" />
+                                    <circle cx="16" cy="4" r="2" fill="#1e2d4a" />
+                                </svg>
+                            </div>
+                            <h4>Choose your scheme</h4>
+                            <p class="step-desc">Select the 2019 or 2024 Scheme card based on your course.</p>
+                        </div>
+
+                        <div class="step-arrow">→</div>
+
+                        <!-- Step 2 -->
+                        <div class="guide-step">
+                            <div class="step-number">2</div>
+                            <div class="step-icon">
+                                <!-- Pencil edit icon -->
+                                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19 5 L27 13 L12 28 L4 28 L4 20 Z" stroke="#1e2d4a" stroke-width="2"
+                                        stroke-linejoin="round" fill="none" />
+                                    <line x1="16" y1="8" x2="24" y2="16" stroke="#1e2d4a" stroke-width="2" />
+                                    <line x1="4" y1="28" x2="4" y2="20" stroke="#1e2d4a" stroke-width="2"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <h4>Edit subject code and course name</h4>
+                            <p class="step-desc">Edit subject name, code, semester and branch in the prompt generator.
+                            </p>
+                        </div>
+
+                        <div class="step-arrow">→</div>
+
+                        <!-- Step 3 -->
+                        <div class="guide-step">
+                            <div class="step-number">3</div>
+                            <div class="step-icon">
+                                <!-- Copy pages icon -->
+                                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="11" y="4" width="16" height="21" rx="3" stroke="#1e2d4a" stroke-width="2"
+                                        fill="#ffffff" />
+                                    <rect x="6" y="8" width="16" height="21" rx="3" stroke="#1e2d4a" stroke-width="2"
+                                        fill="#faf6ef" />
+                                    <line x1="10" y1="14" x2="18" y2="14" stroke="#1e2d4a" stroke-width="1.8"
+                                        stroke-linecap="round" />
+                                    <line x1="10" y1="18" x2="18" y2="18" stroke="#1e2d4a" stroke-width="1.8"
+                                        stroke-linecap="round" />
+                                    <line x1="10" y1="22" x2="15" y2="22" stroke="#1e2d4a" stroke-width="1.8"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <h4>Copy the prompt</h4>
+                            <p class="step-desc">Click "Copy complete prompt". Open Claude or any capable AI model.</p>
+                        </div>
+
+                        <div class="step-arrow">→</div>
+
+                        <!-- Step 4 -->
+                        <div class="guide-step">
+                            <div class="step-number">4</div>
+                            <div class="step-icon">
+                                <!-- Sparkle stars icon -->
+                                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M16 3 L17.6 12.4 L27 14 L17.6 15.6 L16 25 L14.4 15.6 L5 14 L14.4 12.4 Z"
+                                        stroke="#1e2d4a" stroke-width="1.8" stroke-linejoin="round" fill="#ffffff" />
+                                    <path d="M25 4 L25.7 6.3 L28 7 L25.7 7.7 L25 10 L24.3 7.7 L22 7 L24.3 6.3 Z"
+                                        fill="#f2b450" />
+                                    <circle cx="26" cy="23" r="1.6" fill="#f2b450" />
+                                </svg>
+                            </div>
+                            <h4>Start preparing</h4>
+                            <p class="step-desc">Connect Notion MCP, paste prompt with syllabus, notes and PYQs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Efficiency Tip matching image -->
+                    <div class="guide-tip">
+                        <strong>For more efficient results:</strong> Upload notes in Markdown (.md) format where
+                        possible to reduce token usage. In Claude, use the Caveman skill if available to help reduce
+                        token consumption. Keep the original PDFs too when diagrams, tables, equations or page layouts
+                        are important. Check that Notion MCP is connected and authorised before asking the AI to create
+                        or update pages.
+                    </div>
+                </section>
+
+                <!-- ─── Footer ─── -->
+                <footer>
+                    <div class="footer-tagline">You've got this. All the best!</div>
+                    <div class="footer-made">Made with <span class="heart">♥</span> by <a href="https://albiin.me" target="_blank" rel="noopener noreferrer">Albin</a></div>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">Prompt copied to clipboard!</div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
