@@ -794,28 +794,25 @@ footer {
     transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.guide-section.scroll-reveal.is-visible .guide-step:nth-of-type(1) {
+.guide-section.scroll-reveal.is-visible .guide-step {
     opacity: 1;
     transform: translateY(0);
+}
+
+.guide-section.scroll-reveal.is-visible .guide-step:nth-child(1) {
     transition-delay: 0.08s;
 }
 
-.guide-section.scroll-reveal.is-visible .guide-step:nth-of-type(2) {
-    opacity: 1;
-    transform: translateY(0);
-    transition-delay: 0.18s;
+.guide-section.scroll-reveal.is-visible .guide-step:nth-child(3) {
+    transition-delay: 0.2s;
 }
 
-.guide-section.scroll-reveal.is-visible .guide-step:nth-of-type(3) {
-    opacity: 1;
-    transform: translateY(0);
-    transition-delay: 0.28s;
+.guide-section.scroll-reveal.is-visible .guide-step:nth-child(5) {
+    transition-delay: 0.32s;
 }
 
-.guide-section.scroll-reveal.is-visible .guide-step:nth-of-type(4) {
-    opacity: 1;
-    transform: translateY(0);
-    transition-delay: 0.38s;
+.guide-section.scroll-reveal.is-visible .guide-step:nth-child(7) {
+    transition-delay: 0.44s;
 }
 
 .guide-section.scroll-reveal .step-arrow {
@@ -824,22 +821,21 @@ footer {
     transition: opacity 0.45s ease, transform 0.45s ease;
 }
 
-.guide-section.scroll-reveal.is-visible .step-arrow:nth-of-type(1) {
+.guide-section.scroll-reveal.is-visible .step-arrow {
     opacity: 0.6;
     transform: scale(1);
-    transition-delay: 0.13s;
 }
 
-.guide-section.scroll-reveal.is-visible .step-arrow:nth-of-type(2) {
-    opacity: 0.6;
-    transform: scale(1);
-    transition-delay: 0.23s;
+.guide-section.scroll-reveal.is-visible .step-arrow:nth-child(2) {
+    transition-delay: 0.14s;
 }
 
-.guide-section.scroll-reveal.is-visible .step-arrow:nth-of-type(3) {
-    opacity: 0.6;
-    transform: scale(1);
-    transition-delay: 0.33s;
+.guide-section.scroll-reveal.is-visible .step-arrow:nth-child(4) {
+    transition-delay: 0.26s;
+}
+
+.guide-section.scroll-reveal.is-visible .step-arrow:nth-child(6) {
+    transition-delay: 0.38s;
 }
 
 .guide-section.scroll-reveal .guide-tip {
