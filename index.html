@@ -128,10 +128,10 @@
                                     stroke-linecap="round" />
                                 <path d="M345 52L340 38M355 60L360 48M338 65L325 55" stroke="#1e2d4a" stroke-width="2.5"
                                     stroke-linecap="round" />
-                                <path d="M295 75L298 67L306 65L298 63L295 55L292 63L284 65L292 67Z" fill="#1e2d4a" />
-                                <path d="M430 145L432 139L438 137L432 135L430 129L428 135L422 137L428 139Z"
+                                <path class="sparkle-star sparkle-1" d="M295 75L298 67L306 65L298 63L295 55L292 63L284 65L292 67Z" fill="#1e2d4a" />
+                                <path class="sparkle-star sparkle-2" d="M430 145L432 139L438 137L432 135L430 129L428 135L422 137L428 139Z"
                                     fill="#1e2d4a" />
-                                <path d="M415 62L418 52L428 50L418 48L415 38L412 48L402 50L412 52Z" fill="#f2b450" />
+                                <path class="sparkle-star sparkle-3" d="M415 62L418 52L428 50L418 48L415 38L412 48L402 50L412 52Z" fill="#f2b450" />
 
                                 <!-- Stacked Books -->
                                 <!-- Bottom book: pages (white/cream) -->
@@ -259,8 +259,10 @@
                     </div>
                     <div class="actions">
                         <button class="primary" onclick="copyPrompt()">
-                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2">
+                                </path>
                                 <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
                             </svg>
                             Copy complete prompt
@@ -271,7 +273,7 @@
                 </section>
 
                 <!-- ─── Guide Section ─── -->
-                <section class="guide-section" id="guide-section">
+                <section class="guide-section scroll-reveal" id="guide-section">
                     <div class="guide-intro">
                         <div class="guide-bulb">
                             <!-- Lightbulb icon -->
@@ -404,9 +406,10 @@
                 </section>
 
                 <!-- ─── Footer ─── -->
-                <footer>
+                <footer class="scroll-reveal">
                     <div class="footer-tagline">You've got this. All the best!</div>
-                    <div class="footer-made">Made with <span class="heart">♥</span> by <a href="https://albiin.me" target="_blank" rel="noopener noreferrer">Albin</a></div>
+                    <div class="footer-made">Created with <span class="heart">♥</span> by <a href="https://albiin.me"
+                            target="_blank" rel="noopener noreferrer">Albin</a></div>
                 </footer>
             </div>
         </div>
